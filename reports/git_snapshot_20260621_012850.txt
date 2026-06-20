@@ -1,0 +1,16 @@
+Git-снимок проекта
+Дата: 21.06.2026  1:28:50,62
+
+?? .gitignore
+?? 03_backup_project.bat
+?? 04_run_python_project.bat
+?? 05_run_tests_and_report.bat
+?? 06_clean_project_cache.bat
+?? 07_collect_errors_from_logs.bat
+?? 08_git_snapshot.bat
+?? README.md
+?? reports/
+?? requirements.txt
+?? scripts/
+?? src/
+?? tests/
