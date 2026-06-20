@@ -1,0 +1,14 @@
+РђРЅР°Р»РёР· Р»РѕРіРѕРІ
+Р”Р°С‚Р°: 21.06.2026  1:22:09,50
+
+РќР°Р№РґРµРЅРЅС‹Рµ СЃС‚СЂРѕРєРё:
+
+logs\app.log:2:WARNING Demo warning for log analyzer
+logs\app.log:3:ERROR Demo error for log analyzer
+logs\run_20260621_004017.log:10:ERROR: Could not install packages due to an OSError: [WinError 32] Процесс не может получить доступ к файлу, так как этот файл занят другим процессом: 'c:\\users\\евгения\\desktop\\bat-files\\task_manager_app\\.venv\\lib\\site-packages\\pip-25.2.dist-info\\licenses\\src\\pip\\_vendor\\platformdirs'
+logs\run_20260621_004017.log:16:WARNING: Ignoring invalid distribution ~ip (C:\Users\Евгения\Desktop\BAT-FILES\task_manager_app\.venv\Lib\site-packages)
+logs\run_20260621_004017.log:17:WARNING: Ignoring invalid distribution ~ip (C:\Users\Евгения\Desktop\BAT-FILES\task_manager_app\.venv\Lib\site-packages)
+logs\run_20260621_004017.log:37:WARNING: Ignoring invalid distribution ~ip (C:\Users\Евгения\Desktop\BAT-FILES\task_manager_app\.venv\Lib\site-packages)
+logs\run_20260621_004017.log:40:WARNING: Ignoring invalid distribution ~ip (C:\Users\Евгения\Desktop\BAT-FILES\task_manager_app\.venv\Lib\site-packages)
+
+[INFO] РќР°Р№РґРµРЅС‹ РїРѕС‚РµРЅС†РёР°Р»СЊРЅС‹Рµ РѕС€РёР±РєРё.

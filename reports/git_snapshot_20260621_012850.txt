@@ -14,3 +14,27 @@ Git-снимок проекта
 ?? scripts/
 ?? src/
 ?? tests/
+[main (root-commit) 677535a] first_snapshot
+ 16 files changed, 459 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 03_backup_project.bat
+ create mode 100644 04_run_python_project.bat
+ create mode 100644 05_run_tests_and_report.bat
+ create mode 100644 06_clean_project_cache.bat
+ create mode 100644 07_collect_errors_from_logs.bat
+ create mode 100644 08_git_snapshot.bat
+ create mode 100644 README.md
+ create mode 100644 reports/git_snapshot_20260621_012850.txt
+ create mode 100644 reports/log_analysis_20260621_012209.txt
+ create mode 100644 reports/tests_20260621_010231.txt
+ create mode 100644 requirements.txt
+ create mode 100644 scripts/run_project.bat
+ create mode 100644 src/__init__.py
+ create mode 100644 src/main.py
+ create mode 100644 tests/test_main.py
+[OK] Коммит создан.
+
+Последние коммиты:
+677535a first_snapshot
+
+Удаленные репозитории:
